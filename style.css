@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* Contenedor principal pensado para móvil */
+.card {
+  width: 100%;
+  max-width: 430px;
+  background-color: #ffffff;
+  min-height: 100vh;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Portada + logo superpuesto */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 230px;
+  overflow: hidden;
+  background-color: #d1d5db;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-logo {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #ffffff;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Sección amarilla */
+.intro {
+  background-color: #f6f2bd;
+  padding: 28px 24px;
+  text-align: center;
+  border-bottom: 3px solid #9c9221;
+}
+
+.intro h1 {
+  font-size: 1.75rem;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+.intro p {
+  font-size: 1.05rem;
+  line-height: 1.4;
+  color: #374151;
+}
+
+/* Lista de enlaces */
+.links {
+  display: flex;
+  flex-direction: column;
+}
+
+.link-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  text-decoration: none;
+  color: inherit;
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s ease;
+}
+
+.link-item:hover,
+.link-item:active {
+  background-color: #f9fafb;
+}
+
+/* Imagen del logo original */
+.icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.link-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.link-text strong {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.link-text small {
+  font-size: 0.95rem;
+  color: #6b7280;
+}
